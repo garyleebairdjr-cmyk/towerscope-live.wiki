@@ -1,0 +1,24 @@
+# Download
+
+## Latest: TowerScope Live 0.9.3 pre-beta
+
+Released Nov 26, 2026 · 🧪 Pre-beta · 3.0 MB
+
+<a href="https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/download/v0.9.3/TowerScope-Live-0.9.3.apk"><img src="https://img.shields.io/badge/Download-v0.9.3-22D3EE?style=for-the-badge&logo=android&logoColor=white" alt="Download v0.9.3"></a>
+
+Open this page **on your phone** and tap the button. New here? Read [Installing on Android](Installing-on-Android) first; it takes about a minute.
+
+> **This is a pre-beta build.** Everything works, but expect rough edges and frequent updates. Please [report problems](https://github.com/garyleebairdjr-cmyk/towerscope-live/issues) with your phone model and carrier.
+
+Permanent link to the newest build (handy for sharing): 
+`https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/latest/download/TowerScope-Live.apk`
+
+## All versions
+
+Every build is signed with the same key, so you can install any of them over another, except going *down* a version, which needs an uninstall first.
+
+| Version | Released | Channel | Download | Changes |
+|---|---|---|---|---|
+| [v0.9.3](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/tag/v0.9.3) | Nov 26, 2026 | 🧪 Pre-beta | [TowerScope-Live-0.9.3.apk](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/download/v0.9.3/TowerScope-Live-0.9.3.apk) (3.0 MB) | First public pre-beta |
+
+_This page is updated automatically after each release. Full details on the [Releases page](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases)._
