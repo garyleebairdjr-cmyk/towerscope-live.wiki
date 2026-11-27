@@ -7,6 +7,7 @@
 
 **Using it**
 - [🧭 Tour of the app](Tour)
+- [🔑 Getting an OpenCelliD key](Getting-an-OpenCelliD-Key)
 - [📶 Understanding your signal](Understanding-Your-Signal)
 - [🛠️ Better signal guide](Better-Signal-Guide)
 - [❓ FAQ & troubleshooting](FAQ-and-Troubleshooting)
