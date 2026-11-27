@@ -27,6 +27,6 @@ collaborator Art's Apple Developer team, so the seller name on the App Store wil
   location, no long-term history. See [Privacy and permissions](Privacy-and-Permissions).
 - **Testing:** see the TestFlight section of [Testers](Testers). Apple has no 14-day tester rule.
 
-Until then you can build it yourself on a Mac with Xcode (free Apple ID signing lasts 7 days per install).
-See [Building from source](Building-from-Source#iphone). The full plan, including the Apple account steps,
+Until then you can join the TestFlight test, or build it yourself on a Mac with Xcode (free Apple ID signing
+lasts 7 days per install). Both are explained step by step in [Installing on iPhone](Installing-on-iPhone). The full plan, including the Apple account steps,
 is in [IOS.md](https://github.com/garyleebairdjr-cmyk/towerscope-live/blob/main/IOS.md).

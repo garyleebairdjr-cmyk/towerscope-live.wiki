@@ -3,6 +3,7 @@
 **Get the app**
 - [⬇️ Download](Download)
 - [📲 Installing on Android](Installing-on-Android)
+- [📱 Installing on iPhone](Installing-on-iPhone)
 - [🍎 iPhone](iPhone)
 
 **Using it**

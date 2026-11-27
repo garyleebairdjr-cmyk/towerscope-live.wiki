@@ -77,12 +77,15 @@ Requires macOS and Xcode.
 ```bash
 brew install xcodegen
 cd iosApp
-cp Signing.xcconfig Signing.local.xcconfig   # set DEVELOPMENT_TEAM here; this file is gitignored
+echo 'DEVELOPMENT_TEAM = YOURTEAMID' > Signing.local.xcconfig   # gitignored; see Installing on iPhone
 xcodegen                                      # generates TowerScope.xcodeproj
 open TowerScope.xcodeproj                     # pick an iPhone, then Run
 ```
 
-The Xcode build phase runs `./gradlew :shared:embedAndSignAppleFrameworkForXcode`.
+The Xcode build phase runs `./gradlew :shared:embedAndSignAppleFrameworkForXcode`, so a JDK must be visible to
+Xcode (for Homebrew's `openjdk@21`, link it into `/Library/Java/JavaVirtualMachines`). With a free Apple
+Account, also set your own `PRODUCT_BUNDLE_IDENTIFIER` in `Signing.local.xcconfig`. Step-by-step for
+non-developers: [Installing on iPhone](Installing-on-iPhone#option-3-build-it-yourself-advanced).
 
 - **Xcode 26 or later** is required for App Store uploads (Apple's rule since April 28, 2026). The app still
   runs on iOS 16 and newer.

@@ -52,7 +52,8 @@ version shows the nearest known towers, your network type and a full speed test.
 2. **[Install it](Installing-on-Android)**: takes about a minute, no app store or developer tools needed.
 3. **[Take the tour](Tour)**: what each screen shows and how to use it.
 
-Waiting for Google Play or the App Store? See [Editions](Editions) and [Testers](Testers).
+On iPhone? See [Installing on iPhone](Installing-on-iPhone). Waiting for Google Play or the App Store? See
+[Editions](Editions) and [Testers](Testers).
 
 ## Two editions
 
