@@ -12,6 +12,10 @@
 - [🛠️ Better signal guide](Better-Signal-Guide)
 - [❓ FAQ & troubleshooting](FAQ-and-Troubleshooting)
 
+**Editions and testing**
+- [⚖️ Editions](Editions)
+- [🧪 Help test on Google Play](Testers)
+
 **Details**
 - [🧮 How the numbers are calculated](How-the-Numbers-Are-Calculated)
 - [🔒 Privacy & permissions](Privacy-and-Permissions)

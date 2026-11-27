@@ -22,7 +22,9 @@ shared/src/commonMain/kotlin/io/towerscope/
   ui/         theme, Canvas graphics, screens, navigation
 shared/src/androidMain/   TelephonyManager, location, compass, settings intents
 shared/src/iosMain/       CoreTelephony, CoreLocation
-androidApp/               Android activity, permissions, icon
+androidApp/src/main/      Android activity, permissions, icon
+androidApp/src/foss/      background recording service, history export
+androidApp/src/play/      Play Billing unlock and trial, manifest removals
 iosApp/                   SwiftUI host + XcodeGen spec
 ```
 
@@ -33,16 +35,40 @@ Requirements: **JDK 17+** and the Android SDK with **platform 37**.
 ```bash
 git clone https://github.com/garyleebairdjr-cmyk/towerscope-live.git
 cd towerscope-live
-./gradlew :shared:testAndroidHostTest     # unit tests
-./gradlew :androidApp:installDebug        # build and install on a connected phone
-./gradlew :androidApp:assembleRelease     # minified release APK (~3 MB)
+./gradlew :shared:testAndroidHostTest       # unit tests
+./gradlew :androidApp:installFossDebug      # build and install the open-source edition on a connected phone
+./gradlew :androidApp:assembleFossRelease   # open-source release APK (~3 MB)
+./gradlew :androidApp:assemblePlayRelease   # Play edition release APK, for testing
+./gradlew :androidApp:bundlePlayRelease     # Play edition .aab, for Play Console
 ```
+
+### The two editions
+
+Each [edition](Editions) is a Gradle product flavor in the `edition` dimension:
+
+| Flavor | Package | Tasks |
+|---|---|---|
+| `foss` | `io.towerscope.android` | `assembleFossDebug`, `assembleFossRelease` |
+| `play` | `io.towerscope.live` | `assemblePlayDebug`, `assemblePlayRelease`, `bundlePlayRelease` |
+
+Both can be installed on one phone at the same time. The shared code never imports Play Billing; the
+Android app sets `FeatureFlags` at startup from each flavor's `BuildConfig` fields, and the screens hide
+what an edition doesn't have. Play Billing is a `playImplementation` dependency, so the open-source APK
+doesn't contain it.
 
 Use a real phone with a SIM. Emulators report one fake cell with no neighbors or timing advance.
 
+### Signing
+
 Release builds are signed with the keystore named in `TOWERSCOPE_KEYSTORE` (plus
-`TOWERSCOPE_KEYSTORE_PASSWORD`, `TOWERSCOPE_KEY_ALIAS`, `TOWERSCOPE_KEY_PASSWORD`). Without them the
-debug key is used, and that build can't be installed over an official release (uninstall first).
+`TOWERSCOPE_KEYSTORE_PASSWORD`, `TOWERSCOPE_KEY_ALIAS`, `TOWERSCOPE_KEY_PASSWORD`), or in a
+`keystore.properties` file in the repo root with `storeFile`, `storePassword`, `keyAlias` and
+`keyPassword`. Copy `keystore.properties.example` to start; the real file is gitignored. Environment
+variables win when both are set. Without either, the debug key is used, and that build can't be installed
+over an official release (uninstall first).
+
+`scripts/install-release-local.sh [device-serial]` builds the signed open-source edition and installs it
+over an existing copy, keeping its data. It refuses to install if the APK isn't signed with the release key.
 
 ## iPhone
 
@@ -62,9 +88,11 @@ The Xcode build phase runs `./gradlew :shared:embedAndSignAppleFrameworkForXcode
 runs on every push and pull request:
 
 1. Unit tests
-2. Signed, minified release APK
+2. Signed, minified release APK of the open-source edition (`assembleFossRelease`)
 3. On `main`: a GitHub Release with the APK, plus a fixed-name copy (`TowerScope-Live.apk`) so
    `…/releases/latest/download/TowerScope-Live.apk` always points at the newest build
+
+The Play edition isn't built by CI yet. Build it with `bundlePlayRelease` and upload it to Play Console.
 4. Regenerates the wiki's [Download](Download) page
 
 Releases are published only when the signing-key secrets (`KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`,

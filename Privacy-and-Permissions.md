@@ -1,26 +1,41 @@
 # Privacy and permissions
 
 **Short version:** TowerScope Live has no accounts, no ads and no analytics, and it never uploads your
-measurements. It keeps a history on your phone so it can learn where and when your signal is good, and
-**you choose** how much location that history includes, whether it's kept at all, and whether it goes into
-your Google backup. The app only contacts two services, and only for features you use.
+measurements. The app only contacts two services, and only for features you use.
+
+There are two [editions](Editions), and they differ in what they keep:
+
+- **Play edition** (`io.towerscope.live`, being prepared for Google Play): uses location only while the app
+  is open, keeps no long-term history, has no export and no background recording. There's a separate
+  [privacy policy draft](https://github.com/garyleebairdjr-cmyk/towerscope-live/blob/main/PRIVACY.md) for it.
+- **Open-source edition** (`io.towerscope.android`, the one on the [Download](Download) page): can keep a
+  history on your phone to learn where and when your signal is good, but only if you turn it on. **You
+  choose** how much location it includes, whether it goes into your Google backup, whether it keeps
+  recording with the app closed, and whether to export it.
+
+Both editions explain their permissions on their own screen first. Android only asks after you tap
+**Continue**.
 
 ## What the app reads
 
 | Permission | What it's used for |
 |---|---|
-| **Location** (precise) | Android only returns cell tower details to apps with location access. Also used for GPS-based distance, direction to the tower, and finding nearby towers. |
-| **Phone** (`READ_PHONE_STATE`) | Detecting 5G NSA, the data network type and carrier-aggregation bandwidths. The app never makes calls or reads your phone number, contacts or call history. |
-| **Internet / network state** | Tower lookups, speed tests, and knowing whether you're on Wi-Fi or cellular. |
+| **Location** (precise), both editions | Android only returns cell tower details to apps with precise location. Also used for GPS-based distance, direction to the tower, and finding nearby towers. |
+| **Phone** (`READ_PHONE_STATE`), both editions, optional | Detecting 5G NSA, the data network type and carrier-aggregation bandwidths. The app never makes calls or reads your phone number, contacts or call history, and works without it. |
+| **Internet / network state**, both editions | Tower lookups, speed tests, and knowing whether you're on Wi-Fi or cellular. |
+| **Notifications and foreground service**, open-source edition only | Only for optional recording with the app closed, which always shows a notification with a Stop button. |
+| **Google Play billing**, Play edition only | The one-time unlock after the 7-day trial. Google Play handles the payment. |
 
-Radio and GPS readings stop when the app goes to the background.
+Neither edition asks for background location ("Allow all the time"). Radio and GPS readings stop when the
+app goes to the background. The one exception is open-source background recording, which you start
+yourself and which shows a notification for as long as it runs.
 
 ## What it sends, and to whom
 
 | When | Sent to | What's sent |
 |---|---|---|
 | You've added an OpenCelliD key and the app looks up a tower | [OpenCelliD](https://opencellid.org) (`opencellid.org`) | The tower's public identifiers (country/network code, area code, cell ID) and your API key. |
-| You've added an OpenCelliD key and the app lists nearby towers | OpenCelliD | A box of about 2 × 2 km around your GPS position, and your API key. |
+| You've added an OpenCelliD key and the app lists nearby towers | OpenCelliD | A box of about 2 by 2 km around your GPS position, and your API key. |
 | You run a speed test | Cloudflare (`speed.cloudflare.com`) | Test data. Like any website, Cloudflare sees your IP address. |
 
 Without an OpenCelliD key, the app makes **no network requests at all** except speed tests you start.
@@ -30,19 +45,23 @@ Without an OpenCelliD key, the app makes **no network requests at all** except s
 - **Settings**, including your OpenCelliD key. Never backed up.
 - **Saved spots** from Find best spot: the name you give, the signal level and the time. No GPS
   coordinates are saved. Never backed up.
-- **History** (on by default): while the app is open, a signal reading about once a minute, plus each
-  speed test. Each one has the time, the cell you were on, the signal or speed, the phone model, and a
+- **Trial date and unlock** (Play edition only): when you first opened the app, and whether you've
+  unlocked it. Uninstalling may reset the trial; a purchase is restored from your Google account.
+- **History** (open-source edition only, off until you turn it on): a signal reading about once a minute
+  while the app is open (or while background recording runs), plus each speed test. Each one has the time, the cell you were on, the signal or speed, the phone model, and a
   location as precise as you choose. Readings older than 90 days are deleted automatically.
 
 ### Your history choices
 
-All of these are on the **History & patterns** screen (from Overview or Settings):
+These are in the open-source edition, on the **History & patterns** screen (from Overview or Settings):
 
 | Choice | Options |
 |---|---|
-| **Record history** | On or off. Off stops new readings; existing ones stay until you delete them. |
-| **Location with each reading** | **Exact** (GPS as measured: best for finding good spots, but it is a record of where you've been), **Approximate** (rounded to about 100 m), or **None** (no location: the app still learns which towers and times work best). Switching to a less precise option also changes readings you already have. |
+| **Record history** | Off until you turn it on. Off stops new readings; existing ones stay until you delete them. |
+| **Keep recording when the app is closed** | Off by default. On: a notification shows the whole time, with a Stop button, and the radio is read about every 20 seconds. Uses more battery. |
+| **Location with each reading** | **Approximate** is the default once you turn history on. **Exact** (GPS as measured: best for finding good spots, but it is a record of where you've been), **Approximate** (rounded to about 100 m), or **None** (no location: the app still learns which towers and times work best). Switching to a less precise option also changes readings you already have. |
 | **Include in my Google backup** | **Off** (default): history stays on this phone and is deleted when you uninstall. **On**: it goes into Android's automatic Google backup, so it comes back when you reinstall TowerScope Live or set up a new phone from that backup. |
+| **Export as a spreadsheet (CSV)** | Opens Android's share sheet so you can save the file or send it where you choose. The app never uploads it. |
 | **Delete all history** | Removes every reading and speed test from the phone (and from your backup at its next run). |
 
 About Google backup: it only works when backup is turned on in your phone's settings. Restoring on reinstall

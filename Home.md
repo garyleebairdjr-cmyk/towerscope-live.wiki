@@ -47,11 +47,20 @@
 2. **[Install it](Installing-on-Android)**: takes about a minute, no app store or developer tools needed.
 3. **[Take the tour](Tour)**: what each screen shows and how to use it.
 
+## Two editions
+
+TowerScope Live comes in two [editions](Editions). The open-source edition on the [Download](Download) page
+is free, with optional history, export and background recording. The Play edition, coming to Google Play,
+is the simple, private one: location only while the app is open and no long-term history, with a free
+week and then a one-time $1.99 unlock. Want to try it early? See [Testers](Testers).
+
 ## Learn more
 
 - 📶 [Understanding your signal](Understanding-Your-Signal): RSRP, SINR and the other numbers, in plain language
 - 🛠️ [Better signal guide](Better-Signal-Guide): what actually helps, and by roughly how much
 - 🧮 [How the numbers are calculated](How-the-Numbers-Are-Calculated): the math behind distance and speed estimates
+- ⚖️ [Editions](Editions): the Play edition and the open-source edition, side by side
+- 🧪 [Testers](Testers): join the closed test on Google Play
 - 🔒 [Privacy and permissions](Privacy-and-Permissions): what the app reads, stores and sends
 - ❓ [FAQ and troubleshooting](FAQ-and-Troubleshooting)
 - 🍎 [iPhone](iPhone): what's possible and what isn't

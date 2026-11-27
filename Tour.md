@@ -47,7 +47,7 @@ for each, with a button that opens the right settings page and a **Why?** link t
 
 | It notices… | And suggests… |
 |---|---|
-| Weak signal (below −100 / −110 dBm) | Moving: window, higher floor, side facing the tower → *Find best spot* |
+| Weak signal (below −100 / −110 dBm) | Moving: window, higher floor, side facing the tower, then *Find best spot* |
 | Strong but noisy signal (SINR below 0 dB) | Trying a different room or window |
 | A neighbor cell 6 dB+ stronger for 30 s or more | Toggling airplane mode so the phone picks again |
 | Weak 5G | Trying LTE mode |
@@ -155,7 +155,7 @@ shared with other users"*.
 
 ## Find best spot
 
-Opened from the Diagnosis card or **Explore → Find best spot**.
+Opened from the Diagnosis card or **Explore**, then **Find best spot**.
 
 1. Hold the phone the way you normally do and walk slowly.
 2. Pause about **5 seconds** at each place. The big number is a 4-second average, because single
@@ -172,8 +172,8 @@ Differences under about 3 dB are normal variation; 10 dB is ten times the power.
 
 ## History & patterns
 
-Open it from the bottom of **Overview**, or from **Settings → History**. The longer you use the app, the
-more it can tell you:
+*Open-source edition only.* Open it from the bottom of **Overview**, or from **Settings**, then **History**.
+Recording is off until you turn it on there. Once it's on, the longer you use the app, the more it can tell you:
 
 - **Best places:** areas of about 100 m where you've spent time, ranked by typical signal, with typical
   download speed where you've run tests. The area you're in is marked *Here*.
