@@ -1,10 +1,10 @@
 # Download
 
-## Latest: TowerScope Live 0.9.9 pre-beta
+## Latest: TowerScope Live 0.9.10 pre-beta
 
 Released Nov 27, 2026 · 🧪 Pre-beta · 3.0 MB
 
-<a href="https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/download/v0.9.9/TowerScope-Live-0.9.9.apk"><img src="https://img.shields.io/badge/Download-v0.9.9-22D3EE?style=for-the-badge&logo=android&logoColor=white" alt="Download v0.9.9"></a>
+<a href="https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/download/v0.9.10/TowerScope-Live-0.9.10.apk"><img src="https://img.shields.io/badge/Download-v0.9.10-22D3EE?style=for-the-badge&logo=android&logoColor=white" alt="Download v0.9.10"></a>
 
 Open this page **on your phone** and tap the button. New here? Read [Installing on Android](Installing-on-Android) first; it takes about a minute.
 
@@ -19,6 +19,7 @@ Every build is signed with the same key, so you can install any of them over ano
 
 | Version | Released | Channel | Download | Changes |
 |---|---|---|---|---|
+| [v0.9.10](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/tag/v0.9.10) | Nov 27, 2026 | 🧪 Pre-beta | [TowerScope-Live-0.9.10.apk](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/download/v0.9.10/TowerScope-Live-0.9.10.apk) (3.0 MB) | Prefer timing advance over weak database positions; use sibling sectors |
 | [v0.9.9](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/tag/v0.9.9) | Nov 27, 2026 | 🧪 Pre-beta | [TowerScope-Live-0.9.9.apk](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/download/v0.9.9/TowerScope-Live-0.9.9.apk) (3.0 MB) | Name the exact OpenCelliD screens in the key steps; link the picture guide |
 | [v0.9.8](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/tag/v0.9.8) | Nov 27, 2026 | 🧪 Pre-beta | [TowerScope-Live-0.9.8.apk](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/download/v0.9.8/TowerScope-Live-0.9.8.apk) (3.0 MB) | Add Switch towers buttons, clearer key sign-up steps, update-safety test |
 | [v0.9.7](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/tag/v0.9.7) | Nov 27, 2026 | 🧪 Pre-beta | [TowerScope-Live-0.9.7.apk](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/download/v0.9.7/TowerScope-Live-0.9.7.apk) (3.0 MB) | Radar: true vs magnetic north, prominent direction beam to the tower |
