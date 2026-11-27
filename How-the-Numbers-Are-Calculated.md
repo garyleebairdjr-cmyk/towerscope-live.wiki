@@ -16,10 +16,26 @@ each with an uncertainty bar. The headline distance is the most trustworthy one 
 
 | Method | Needs | Confidence | How it works |
 |---|---|---|---|
-| **GPS ↔ tower database** | OpenCelliD key + GPS | High if the tower is well surveyed | Great-circle (haversine) distance between your GPS fix and the tower's recorded position. |
+| **GPS ↔ tower database** | OpenCelliD key + GPS | High if the tower is well surveyed; low with few reports or another sector's position | Great-circle (haversine) distance between your GPS fix and the tower's recorded position. |
 | **Timing advance** | TA reported by the modem | High | The tower measures signal round-trip time. LTE steps are 16 Tₛ ≈ **78.1 m** of one-way distance; GSM ≈ 554 m. Reflections can only make it read longer, never shorter. |
 | **Path-loss model** | RSRP + band | Low (±50%) | Inverts the Okumura-Hata / COST-231 model: path loss = assumed transmit power − measured RSRP, then solves for the distance that produces it in your environment. |
 | **Free-space limit** | RSRP + band | Upper bound only | The farthest the tower could be if nothing at all were in the way. The real distance is always shorter. |
+
+**Which one becomes the headline:**
+
+1. A position the tower **broadcasts** itself (older CDMA networks).
+2. A **well-surveyed** database position: at least 3 reports and a stated range of 2 km or less.
+3. **Timing advance**, when the database position is weak. OpenCelliD positions are averages of where
+   phones heard the cell, so with only one or two reports they can be hundreds of metres off, while
+   timing advance is good to about ±78 m on LTE. The weak database distance still appears in the
+   comparison, and still gives the direction.
+4. A weak database position, when there's no timing advance.
+5. The path-loss model, as a last resort.
+
+**When your exact sector isn't in the database:** a tower usually has three or more sectors (antennas
+facing different ways), and OpenCelliD often has some of them but not others. On LTE, if your sector is
+missing, the app looks for another sector of the same tower (same eNB number) in the nearby-towers search
+and uses its position. It's labelled *"sector N of the same tower"* and always counts as low confidence.
 
 **Tuning:** in Settings you can set the environment (urban, suburban, rural), tower height (default 30 m)
 and reference transmit power (default 30 dBm per resource element). These only affect the path-loss
