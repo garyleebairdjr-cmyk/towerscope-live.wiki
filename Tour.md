@@ -170,6 +170,22 @@ Differences under about 3 dB are normal variation; 10 dB is ten times the power.
 
 ---
 
+## History & patterns
+
+Open it from the bottom of **Overview**, or from **Settings → History**. The longer you use the app, the
+more it can tell you:
+
+- **Best places:** areas of about 100 m where you've spent time, ranked by typical signal, with typical
+  download speed where you've run tests. The area you're in is marked *Here*.
+- **Time of day:** typical signal and speed by morning, afternoon, evening and night, with a plain-language
+  finding when there's a real difference (for example, *speeds here are about 60% lower in the evening*).
+- **Your towers:** every cell you've used, with your typical signal and speed on each.
+- **Alerts:** a warning when this week is clearly worse than usual where you are (6 dB weaker signal, or
+  downloads 40% slower), comparing readings from the same phone only.
+
+Every finding waits for enough data, so one bad reading doesn't produce advice. Below the findings you
+choose what's kept: see [Privacy and Permissions](Privacy-and-Permissions#your-history-choices).
+
 ## Settings
 
 - **Tower database:** your OpenCelliD key (stored only on the phone, excluded from backups).
