@@ -13,6 +13,10 @@ There are two [editions](Editions), and they differ in what they keep:
   choose** how much location it includes, whether it goes into your Google backup, whether it keeps
   recording with the app closed, and whether to export it.
 
+The **iPhone** version (`io.towerscope.live`, being prepared for the App Store) follows the Play edition's
+rules. iPhones don't let apps read which tower you're on or the signal strength, so it uses your location only
+to find the towers recorded near you. There's no phone permission on iPhone.
+
 Both editions explain their permissions on their own screen first. Android only asks after you tap
 **Continue**.
 

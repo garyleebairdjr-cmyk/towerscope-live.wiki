@@ -52,7 +52,8 @@
 TowerScope Live comes in two [editions](Editions). The open-source edition on the [Download](Download) page
 is free, with optional history, export and background recording. The Play edition, coming to Google Play,
 is the simple, private one: location only while the app is open and no long-term history, with a free
-week and then a one-time $1.99 unlock. Want to try it early? See [Testers](Testers).
+week and then a one-time $1.99 unlock. An [iPhone](iPhone) version is coming to the App Store on the same
+terms. Want to try either early? See [Testers](Testers).
 
 ## Learn more
 
@@ -63,7 +64,7 @@ week and then a one-time $1.99 unlock. Want to try it early? See [Testers](Teste
 - 🧪 [Testers](Testers): join the closed test on Google Play
 - 🔒 [Privacy and permissions](Privacy-and-Permissions): what the app reads, stores and sends
 - ❓ [FAQ and troubleshooting](FAQ-and-Troubleshooting)
-- 🍎 [iPhone](iPhone): what's possible and what isn't
+- 🍎 [iPhone](iPhone): what's possible, what isn't, and the App Store plan
 - 👩‍💻 [Building from source](Building-from-Source)
 
 > **One honest note up front:** no app can make your signal stronger by itself. Android and iOS don't let

@@ -76,11 +76,25 @@ Requires macOS and Xcode.
 
 ```bash
 brew install xcodegen
-cd iosApp && xcodegen          # generates TowerScope.xcodeproj
-open TowerScope.xcodeproj      # choose your signing team, then Run
+cd iosApp
+cp Signing.xcconfig Signing.local.xcconfig   # set DEVELOPMENT_TEAM here; this file is gitignored
+xcodegen                                      # generates TowerScope.xcodeproj
+open TowerScope.xcodeproj                     # pick an iPhone, then Run
 ```
 
 The Xcode build phase runs `./gradlew :shared:embedAndSignAppleFrameworkForXcode`.
+
+- **Xcode 26 or later** is required for App Store uploads (Apple's rule since April 28, 2026). The app still
+  runs on iOS 16 and newer.
+- **Bundle ID** `io.towerscope.live`. The Team ID stays a placeholder (`YOUR_APPLE_TEAM_ID`) in git.
+- **Purchases without App Store Connect:** the Run scheme uses `iosApp/TowerScope/TowerScope.storekit`, so the
+  trial and unlock can be tried in the simulator.
+- **Linux can't build the iPhone app.** On Linux you can check the shared Kotlin with
+  `./gradlew :shared:compileKotlinMetadata :shared:compileIosMainKotlinMetadata`. The
+  [`ios.yml`](https://github.com/garyleebairdjr-cmyk/towerscope-live/blob/main/.github/workflows/ios.yml)
+  workflow builds an unsigned simulator app on GitHub's Macs for every change, and uploads to TestFlight
+  only when started by hand with the signing secrets in place. Details in
+  [IOS.md](https://github.com/garyleebairdjr-cmyk/towerscope-live/blob/main/IOS.md).
 
 ## Continuous builds and releases
 

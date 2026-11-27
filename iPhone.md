@@ -9,22 +9,24 @@ iOS doesn't let third-party apps read cell tower IDs or signal strength. Apple r
 ago, and every iPhone app is subject to it. So on iPhone, TowerScope Live can show:
 
 - ✅ your network type (LTE / 5G NSA / 5G SA)
-- ✅ nearby towers from OpenCelliD, with distance, direction and compass
+- ✅ the towers recorded near you in OpenCelliD, with distance, direction and compass to the nearest one
 - ✅ the full speed test
 - ✅ the Better signal guide
 - ❌ live signal strength, timing-advance distance, neighbor cells or the Diagnosis checks
 
-The full experience is Android-only.
+It also can't tell which tower your iPhone is using, so the Overview shows the *nearest known* tower and says
+so. The full experience is Android-only.
 
-## 2. Installing outside the App Store isn't simple
+## 2. Coming to the App Store
 
-Apple requires every app to be signed by a registered developer. Today the options are:
+I'm preparing an App Store version, tested through TestFlight first. It will be published on my
+collaborator Art's Apple Developer team, so the seller name on the App Store will be his account's name.
 
-| Option | What it needs |
-|---|---|
-| **Build it yourself** | A Mac with Xcode. Free Apple ID signing lasts 7 days per install. See [Building from source](Building-from-Source#iphone). |
-| **TestFlight beta** | An Apple Developer account ($99/year). Testers install through Apple's TestFlight app. |
-| **App Store** | An Apple Developer account and Apple's review. |
+- **Price:** free to download, 7 days of everything, then a one-time $1.99 unlock. No subscription.
+- **Privacy:** the same as the Google Play edition. Location only while the app is open, no background
+  location, no long-term history. See [Privacy and permissions](Privacy-and-Permissions).
+- **Testing:** see the TestFlight section of [Testers](Testers). Apple has no 14-day tester rule.
 
-TestFlight or the App Store may come later. If you'd like that, please open an
-[issue](https://github.com/garyleebairdjr-cmyk/towerscope-live/issues).
+Until then you can build it yourself on a Mac with Xcode (free Apple ID signing lasts 7 days per install).
+See [Building from source](Building-from-Source#iphone). The full plan, including the Apple account steps,
+is in [IOS.md](https://github.com/garyleebairdjr-cmyk/towerscope-live/blob/main/IOS.md).
