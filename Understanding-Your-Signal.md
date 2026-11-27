@@ -8,6 +8,9 @@ grades TowerScope Live shows. All signal values are in **dB** or **dBm**, which 
 
 Signal values are negative. **Closer to zero is better** (−80 beats −110).
 
+> These readings come from the Android editions. iPhones don't let apps read signal strength, so the iPhone
+> version can't show them; this page still explains what the numbers mean if you see them elsewhere.
+
 ---
 
 ## The two that matter most

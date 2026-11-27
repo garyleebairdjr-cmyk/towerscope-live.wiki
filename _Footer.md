@@ -1,1 +1,1 @@
-TowerScope Live · free and open source · tower data from [OpenCelliD](https://opencellid.org) (CC BY-SA 4.0) · speed tests by [Cloudflare](https://speed.cloudflare.com)
+TowerScope Live · open source · free on GitHub; Google Play and iPhone editions have a free week, then a one-time unlock · tower data from [OpenCelliD](https://opencellid.org) (CC BY-SA 4.0) · speed tests by [Cloudflare](https://speed.cloudflare.com)

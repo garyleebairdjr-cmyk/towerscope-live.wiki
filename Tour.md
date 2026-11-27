@@ -3,6 +3,27 @@
 TowerScope Live has four tabs (**Overview**, **Signal**, **Towers** and **Speed**) plus detail screens
 you reach by tapping almost anything. Screenshots were taken on a Samsung Galaxy A16 on T-Mobile LTE.
 
+This tour describes the Android app. Where the [editions](Editions) differ, it says so. On **iPhone**,
+Apple doesn't let apps read which tower the phone is using or the signal strength, so the Signal tab, the
+diagnosis and the tower-specific numbers below are Android-only; see [iPhone](iPhone) and the
+[iPhone notes](#on-iphone) at the end.
+
+---
+
+## First start
+
+- **Free trial** (Google Play and iPhone editions). On Android the 7 days start when you first open the
+  app. On iPhone, the app first explains the trial (how long it lasts, what happens when it ends, and the
+  one-time price) and starts it only when you tap **Start my free 7-day trial**. The open-source edition is
+  free and skips this.
+- **Before we start.** A card explains what the app does with your location and that it only uses it while
+  the app is open. Nothing is asked until you tap **Continue**; then Android or iOS shows its own dialog.
+  Choose **While using the app**. Neither edition ever asks for "Allow all the time".
+- On Android, a second dialog asks for the optional **phone** permission. Android words it as "make and
+  manage phone calls", but TowerScope only reads the network type and 5G details. You can say no.
+- **Not now** skips the location request. A small *Location is off* card stays on the Overview with a
+  **Turn on location** button, and the Speed tab still works.
+
 ---
 
 ## Overview
@@ -37,6 +58,7 @@ Scroll down for:
 - **Distance and bearing**, and **estimated download/upload** speeds from the radio model, next to
   Android's own estimate.
 - **Explore:** shortcuts to the serving cell, *Find best spot*, the *Better signal guide*, and more.
+- **History & patterns** (open-source edition): a shortcut at the bottom. See [below](#history--patterns).
 
 <br clear="right">
 
@@ -121,7 +143,8 @@ Details: [How the numbers are calculated](How-the-Numbers-Are-Calculated).
 - **Heard by your phone:** neighbor cells, strongest first.
 - **Switch towers:** buttons that open airplane mode and network mode, the two settings that make your
   phone choose a tower again. No app can pick a tower for you. See the [FAQ](FAQ-and-Troubleshooting#can-i-choose-which-tower-my-phone-uses).
-- **Database nearby:** towers recorded in OpenCelliD within about 1 km (0.6 mi). Needs a key.
+- **Database nearby:** towers recorded in OpenCelliD within about 1 km (0.6 mi). Needs a key. On iPhone the
+  Towers tab opens here, because the phone can't report the cells it hears.
 
 ---
 
@@ -186,13 +209,44 @@ Recording is off until you turn it on there. Once it's on, the longer you use th
 Every finding waits for enough data, so one bad reading doesn't produce advice. Below the findings you
 choose what's kept: see [Privacy and Permissions](Privacy-and-Permissions#your-history-choices).
 
+The settings at the bottom of the screen:
+
+- **Record history:** off until you turn it on.
+- **Keep recording when the app is closed:** off by default. It runs with a notification the whole time;
+  tap **Stop** in the notification (expand it first on Samsung phones) or turn the switch off to end it. The
+  radio is read about every 20 seconds and location about every 30 seconds while the app is closed. On
+  Android 13 and newer, the first time you turn it on, Android asks whether TowerScope may show
+  notifications. Allow it, so the Stop button is visible.
+- **Location with each reading:** Exact, Approximate (the default) or None.
+- **Include in my Google backup:** off by default.
+- **Export as a spreadsheet (CSV):** opens Android's share sheet with `towerscope-history.csv`, so you can
+  save it to Files or Drive, or send it where you choose. Each row is one reading or speed test, with the time
+  (UTC and local hour), location, cell, signal or speeds, and the phone model.
+- **Delete all history.**
+
 ## Settings
 
 - **Tower database:** your OpenCelliD key (stored only on the phone, excluded from backups).
 - **Propagation model:** environment (urban, suburban, rural), tower height, transmit power and handset
   power. These tune the path-loss distance and speed estimates.
 - **Display:** units (miles/feet or km/m; defaults to your region) and refresh rate.
-- **About:** version and data sources.
+- **TowerScope Live unlock** (Google Play and iPhone editions): days left in the free trial, **Unlock**
+  for the one-time price, and **Restore purchase** if you've bought it before on the same Google or Apple
+  account.
+- **History** (open-source edition): a shortcut to History & patterns, with what's being recorded.
+- **About:** version, **edition** (Google Play, Open source or App Store) and data sources.
 
-**Device & network** (from **Explore** on the Overview tab) shows your phone model, Android version,
+**Device & network** (from **Explore** on the Overview tab) shows your phone model, Android or iOS version,
 network details, Android's bandwidth estimates and the current GPS fix.
+
+## On iPhone
+
+The iPhone version uses the same screens, with what Apple allows:
+
+- **Overview:** your network type, and the **nearest known tower** from OpenCelliD with its distance,
+  direction and compass beam. A note under the radar says it may not be the tower your iPhone is using.
+  Without an OpenCelliD key, the note tells you to add one.
+- **Signal:** a note explaining that iPhones don't let apps read signal strength.
+- **Towers:** opens on **Database nearby**.
+- **Speed:** the full speed test. The "predicted" comparison needs signal readings, so it's Android-only.
+- **No History & patterns**, background recording or export, the same as the Google Play edition.

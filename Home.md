@@ -16,7 +16,7 @@
   <a href="https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/latest"><img src="https://img.shields.io/github/v/release/garyleebairdjr-cmyk/towerscope-live?label=latest%20version&color=34D399" alt="Latest version"></a>
   <a href="https://github.com/garyleebairdjr-cmyk/towerscope-live/actions/workflows/android.yml"><img src="https://github.com/garyleebairdjr-cmyk/towerscope-live/actions/workflows/android.yml/badge.svg" alt="Build status"></a>
   <img src="https://img.shields.io/badge/Android-10%2B-3DDC84?logo=android&logoColor=white" alt="Android 10+">
-  <img src="https://img.shields.io/badge/price-free-A78BFA" alt="Free">
+  <img src="https://img.shields.io/badge/open%20source%20edition-free-A78BFA" alt="Open-source edition: free">
 </p>
 
 <p align="center">
@@ -40,12 +40,19 @@
 | 🩺 **Diagnoses problems** | Spots common issues (weak signal, a better cell nearby, weak 5G, battery saver, a busy tower) and tells you what to do. |
 | 🧭 **Finds your best spot** | Walk around and compare signal at each place; your best spot rises to the top. |
 | 📖 **Gives honest advice** | A guide to what really improves reception, and which popular tricks don't work. |
+| 🗂️ **Learns your patterns** | Open-source edition, if you turn it on: best places, times of day and towers over 90 days, with optional CSV export and recording while the app is closed. |
+| 🔒 **Respects your privacy** | Explains every permission before asking, uses location only while open (unless you choose background recording), and never uploads your readings. |
+
+Everything above is on Android. On iPhone, Apple doesn't let apps read the tower or signal, so the iPhone
+version shows the nearest known towers, your network type and a full speed test. See [iPhone](iPhone).
 
 ## Get started
 
-1. **[Download the app](Download)**: the latest version, or any earlier one.
+1. **[Download the app](Download)**: the open-source edition for Android, latest or any earlier version.
 2. **[Install it](Installing-on-Android)**: takes about a minute, no app store or developer tools needed.
 3. **[Take the tour](Tour)**: what each screen shows and how to use it.
+
+Waiting for Google Play or the App Store? See [Editions](Editions) and [Testers](Testers).
 
 ## Two editions
 

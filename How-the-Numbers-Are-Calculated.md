@@ -7,6 +7,11 @@ This page explains how, and how much to trust each result.
 > These are engineering estimates, not lab measurements. The app always tells you which method produced
 > a number and how confident it is.
 
+> **Android and iPhone.** Everything on this page applies to the Android editions, which read the radio.
+> iPhones don't let apps read radio measurements, so the iPhone version only uses the first distance method
+> below (your GPS position to a tower's position in OpenCelliD), applied to the *nearest known* tower, plus
+> the bearing. Speed estimates need signal readings, so they're Android-only.
+
 ---
 
 ## Distance to the tower
@@ -16,7 +21,7 @@ each with an uncertainty bar. The headline distance is the most trustworthy one 
 
 | Method | Needs | Confidence | How it works |
 |---|---|---|---|
-| **GPS ↔ tower database** | OpenCelliD key + GPS | High if the tower is well surveyed; low with few reports or another sector's position | Great-circle (haversine) distance between your GPS fix and the tower's recorded position. |
+| **GPS to tower database** | OpenCelliD key + GPS | High if the tower is well surveyed; low with few reports or another sector's position | Great-circle (haversine) distance between your GPS fix and the tower's recorded position. |
 | **Timing advance** | TA reported by the modem | High | The tower measures signal round-trip time. LTE steps are 16 Tₛ ≈ **78.1 m** of one-way distance; GSM ≈ 554 m. Reflections can only make it read longer, never shorter. |
 | **Path-loss model** | RSRP + band | Low (±50%) | Inverts the Okumura-Hata / COST-231 model: path loss = assumed transmit power − measured RSRP, then solves for the distance that produces it in your environment. |
 | **Free-space limit** | RSRP + band | Upper bound only | The farthest the tower could be if nothing at all were in the way. The real distance is always shorter. |

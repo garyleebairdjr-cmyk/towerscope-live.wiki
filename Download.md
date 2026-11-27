@@ -8,6 +8,8 @@ Released Nov 27, 2026 · 🧪 Pre-beta · 3.1 MB
 
 Open this page **on your phone** and tap the button. New here? Read [Installing on Android](Installing-on-Android) first; it takes about a minute.
 
+These downloads are the free **open-source edition** for Android. The Google Play and iPhone editions are described on [Editions](Editions).
+
 > **This is a pre-beta build.** Everything works, but expect rough edges and frequent updates. Please [report problems](https://github.com/garyleebairdjr-cmyk/towerscope-live/issues) with your phone model and carrier.
 
 Permanent link to the newest build (handy for sharing): 

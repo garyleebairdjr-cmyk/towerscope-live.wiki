@@ -9,7 +9,7 @@ OpenCelliD signs you in with a link it emails you.
 
 ## 1. Open the sign-in page
 
-In TowerScope Live, open **Settings** (the gear) → **Tower database** and tap **Get a free key**.
+In TowerScope Live, open **Settings** (the gear), **Tower database** and tap **Get a free key**.
 
 - **New to OpenCelliD?** Tap **Sign-up for free** at the bottom and follow the sign-up steps.
 - **Already have an account?** Enter your email address and tap **LOGIN WITH EMAIL**.
@@ -49,14 +49,19 @@ that switches the token off for good.
 
 ## 6. Paste it into TowerScope Live
 
-Go back to TowerScope Live: **Settings** → **Tower database**. Paste the token into **API key** and tap
+Go back to TowerScope Live: **Settings**, **Tower database**. Paste the token into **API key** and tap
 **Save key**.
 
 ![TowerScope Live settings, with a saved API key shown as dots](images/opencellid/7-app-settings.png)
 
-To check it worked, open **Towers → Database nearby**. It should list the towers recorded around you.
+To check it worked, open the **Towers** tab, then **Database nearby**. It should list the towers recorded around you.
 
 ## Good to know
+
+- **The same steps work on iPhone.** There, the key is what lets the app show any towers at all, because
+  iPhones can't report the tower they're using.
+- **Each edition has its own settings.** If you have the Google Play and open-source editions on one phone,
+  enter the key in each.
 
 - **The key stays on your phone.** It's never sent anywhere except to OpenCelliD with tower lookups, and
   it's left out of cloud backups. See [Privacy and Permissions](Privacy-and-Permissions).
