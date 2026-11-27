@@ -35,6 +35,12 @@ The app computes the **great-circle initial bearing** from your GPS position to 
 and compass arrow apply your phone's compass with **magnetic declination** correction so north is true
 north.
 
+The declination comes from the World Magnetic Model for your position and date: Android's
+`GeomagneticField`, or CoreLocation's true heading on iPhone. In the continental US it ranges from about
+15° W in Maine to about 15° E in Washington State. The radar shows magnetic north as a separate amber
+**MN** marker. Until GPS has a fix the correction can't be applied yet, and the caption under the radar
+says the N shown is magnetic.
+
 ## Band and frequency
 
 Your phone reports a channel number. The app converts it to a band and exact frequencies using the 3GPP

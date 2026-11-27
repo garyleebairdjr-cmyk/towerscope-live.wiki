@@ -17,6 +17,10 @@ The first screen answers *"which tower am I on, and how far away is it?"*
 - **Serving tower distance:** the best available estimate, with the other unit alongside
   (for example *128 ft ≈ 0.039 km*). The line below says which method produced it.
 - **Radar:** you're in the middle. It rotates with your compass so it matches the way you're facing.
+  - The **red N** is true north (maps and tower bearings use it). The **amber MN** is magnetic north,
+    where a hiking compass points. The line under the radar says how far apart they are where you are.
+  - When the tower's position is known, a **bold beam** points to it, tagged with its bearing. The line
+    below says which way to turn, for example *Tower 235° SW · turn 40° left*.
   - A **dashed ring** means the distance is known but the direction isn't. Add a free
     [OpenCelliD key](FAQ-and-Troubleshooting#how-do-i-get-an-opencellid-key) to place the tower exactly.
   - With a key, towers appear as dots you can tap.
