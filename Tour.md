@@ -119,6 +119,8 @@ Details: [How the numbers are calculated](How-the-Numbers-Are-Calculated).
 
 - **Connected:** the cells carrying your traffic (serving, plus secondary/5G cells).
 - **Heard by your phone:** neighbor cells, strongest first.
+- **Switch towers:** buttons that open airplane mode and network mode, the two settings that make your
+  phone choose a tower again. No app can pick a tower for you. See the [FAQ](FAQ-and-Troubleshooting#can-i-choose-which-tower-my-phone-uses).
 - **Database nearby:** towers recorded in OpenCelliD within about 1 km (0.6 mi). Needs a key.
 
 ---

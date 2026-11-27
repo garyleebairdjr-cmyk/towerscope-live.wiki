@@ -11,12 +11,29 @@ Android 10 or newer with a SIM card. All the main features work on any carrier. 
 manufacturer. iPhones are limited by Apple; see [iPhone](iPhone).
 
 ### How do I get an OpenCelliD key?
-1. Create a free account at [opencellid.org](https://opencellid.org).
-2. Copy the **API access token** from your account page.
-3. In TowerScope Live: **Settings → Tower database**, paste it, and save.
+It's free and takes about a minute:
+
+1. In TowerScope Live, open **Settings → Tower database** and tap **Get a free key**
+   (or go to [opencellid.org](https://opencellid.org/register.php)).
+2. Enter your email address.
+3. Open the email from OpenCelliD and tap its link. That signs you in.
+4. Copy your **access token**. It starts with `pk.`
+5. Back in TowerScope Live, paste it into the **API key** field and tap **Save key**.
+
+OpenCelliD calls it an *access token* and the app calls it an *API key*; they're the same thing.
 
 The key lets the app look up where towers are, which enables the bearing, compass arrow and exact
-distance by GPS. It's stored only on your phone.
+distance by GPS. It's stored only on your phone, and it's kept when you update the app.
+
+### Can I choose which tower my phone uses?
+No. Your phone and your carrier choose the tower, and Android and iOS don't let any app pick one, with
+or without a key. You can make the phone choose again, though. At the bottom of **Towers → Detected by
+phone** there are two buttons:
+
+- **Open airplane mode:** turn it on, wait about 10 seconds, then turn it off. The phone searches again
+  and often lands on a stronger cell.
+- **Open network mode:** if 5G is weak, choose LTE. That often moves you to a stronger tower. Set it back
+  when you move somewhere else.
 
 ### Does it use much data?
 Almost none, except speed tests. A tower lookup is a few kilobytes. A speed test can use **100 MB or
