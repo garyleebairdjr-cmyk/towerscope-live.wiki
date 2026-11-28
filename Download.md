@@ -1,10 +1,10 @@
 # Download
 
-## Latest: TowerScope Live 0.9.11 pre-beta
+## Latest: TowerScope Live 0.9.14 pre-beta
 
-Released Nov 27, 2026 · 🧪 Pre-beta · 3.1 MB
+Released Nov 28, 2026 · 🧪 Pre-beta · 3.1 MB
 
-<a href="https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/download/v0.9.11/TowerScope-Live-0.9.11.apk"><img src="https://img.shields.io/badge/Download-v0.9.11-22D3EE?style=for-the-badge&logo=android&logoColor=white" alt="Download v0.9.11"></a>
+<a href="https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/download/v0.9.14/TowerScope-Live-0.9.14.apk"><img src="https://img.shields.io/badge/Download-v0.9.14-22D3EE?style=for-the-badge&logo=android&logoColor=white" alt="Download v0.9.14"></a>
 
 Open this page **on your phone** and tap the button. New here? Read [Installing on Android](Installing-on-Android) first; it takes about a minute.
 
@@ -21,6 +21,7 @@ Every build is signed with the same key, so you can install any of them over ano
 
 | Version | Released | Channel | Download | Changes |
 |---|---|---|---|---|
+| [v0.9.14](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/tag/v0.9.14) | Nov 28, 2026 | 🧪 Pre-beta | [TowerScope-Live-0.9.14.apk](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/download/v0.9.14/TowerScope-Live-0.9.14.apk) (3.1 MB) | Merge pull request #1 from garyleebairdjr-cmyk/ios-prep |
 | [v0.9.11](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/tag/v0.9.11) | Nov 27, 2026 | 🧪 Pre-beta | [TowerScope-Live-0.9.11.apk](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/download/v0.9.11/TowerScope-Live-0.9.11.apk) (3.1 MB) | New History & patterns screen: signal and speed history kept on the phone for 90 days, with best places, times of day an |
 | [v0.9.10](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/tag/v0.9.10) | Nov 27, 2026 | 🧪 Pre-beta | [TowerScope-Live-0.9.10.apk](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/download/v0.9.10/TowerScope-Live-0.9.10.apk) (3.0 MB) | Prefer timing advance over weak database positions; use sibling sectors |
 | [v0.9.9](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/tag/v0.9.9) | Nov 27, 2026 | 🧪 Pre-beta | [TowerScope-Live-0.9.9.apk](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/download/v0.9.9/TowerScope-Live-0.9.9.apk) (3.0 MB) | Name the exact OpenCelliD screens in the key steps; link the picture guide |
