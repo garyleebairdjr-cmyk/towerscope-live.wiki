@@ -47,6 +47,7 @@ It follows the Play edition's privacy rules and price. The details are in [IOS.m
 | Nearby towers from OpenCelliD | Yes | Yes | Yes |
 | Distance and direction | To your serving tower | To your serving tower | To the nearest known tower |
 | Speed test | Yes | Yes | Yes |
+| [Wireless mode](Wireless-Mode): Wi-Fi and Bluetooth lists, Find mode, Wi-Fi vault | Yes, only while the app is open | Yes, only while the app is open | Not available |
 | Location | Precise, only while the app is open | Precise, only while the app is open (unless you turn on background recording) | Precise, only while the app is open |
 | Background recording | Not available | Optional, off by default, with a notification while it runs | Not available |
 | Long-term history | Not available | Optional, off by default, up to 90 days on the phone | Not available |

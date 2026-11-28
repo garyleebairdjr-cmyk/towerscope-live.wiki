@@ -8,6 +8,7 @@
 
 **Using it**
 - [🧭 Tour of the app](Tour)
+- [🛜 Wireless mode](Wireless-Mode)
 - [🔑 Getting an OpenCelliD key](Getting-an-OpenCelliD-Key)
 - [📶 Understanding your signal](Understanding-Your-Signal)
 - [🛠️ Better signal guide](Better-Signal-Guide)

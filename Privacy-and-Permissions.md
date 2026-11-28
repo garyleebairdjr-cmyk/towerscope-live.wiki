@@ -26,6 +26,9 @@ Both editions explain their permissions on their own screen first. Android only 
 |---|---|
 | **Location** (precise), both editions | Android only returns cell tower details to apps with precise location. Also used for GPS-based distance, direction to the tower, and finding nearby towers. |
 | **Phone** (`READ_PHONE_STATE`), both editions, optional | Detecting 5G NSA, the data network type and carrier-aggregation bandwidths. The app never makes calls or reads your phone number, contacts or call history, and works without it. |
+| **Wi-Fi state**, both editions | [Wireless mode](Wireless-Mode): listing nearby Wi-Fi networks, which Android also ties to precise location. The app never connects to or changes a network. |
+| **Nearby devices** (`BLUETOOTH_SCAN`, `BLUETOOTH_CONNECT`), both editions, optional | Wireless mode: listing nearby Bluetooth devices. Never used for location, and the app never pairs or connects. |
+| **Biometric unlock**, both editions | Opening the Wi-Fi vault. Android does the check; the app only learns that the phone was unlocked. |
 | **Internet / network state**, both editions | Tower lookups, speed tests, and knowing whether you're on Wi-Fi or cellular. |
 | **Notifications and foreground service**, open-source edition only | Only for optional recording with the app closed, which always shows a notification with a Stop button. |
 | **Google Play billing**, Play edition only | The one-time unlock after the 7-day trial. Google Play handles the payment. |
@@ -51,6 +54,10 @@ Without an OpenCelliD key, the app makes **no network requests at all** except s
   coordinates are saved. Never backed up.
 - **Trial date and unlock** (Play edition only): when you first opened the app, and whether you've
   unlocked it. Uninstalling may reset the trial; a purchase is restored from your Google account.
+- **Wi-Fi vault** (Android): only the names and passwords you enter or import, encrypted with Android Keystore
+  behind your fingerprint, face or screen lock. Never backed up, exported or sent.
+- **Wi-Fi and Bluetooth scan results** are not stored. The app saves only the times of its recent Wi-Fi scans, to
+  keep to Android's limit.
 - **History** (open-source edition only, off until you turn it on): a signal reading about once a minute
   while the app is open (or while background recording runs), plus each speed test. Each one has the time, the cell you were on, the signal or speed, the phone model, and a
   location as precise as you choose. Readings older than 90 days are deleted automatically.
