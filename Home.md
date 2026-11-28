@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/garyleebairdjr-cmyk/towerscope-live/blob/main/docs/video/TowerScope-Live.mp4"><img src="https://raw.githubusercontent.com/garyleebairdjr-cmyk/towerscope-live/main/docs/video/poster.png" width="560" alt="TowerScope Live: a 43-second video tour. Click to play."></a>
+  <a href="https://garyleebairdjr-cmyk.github.io/towerscope-live/video/"><img src="https://raw.githubusercontent.com/garyleebairdjr-cmyk/towerscope-live/main/docs/video/poster.png" width="560" alt="TowerScope Live: a 43-second video tour. Click to play."></a>
   <br><sub>A 43-second tour of the app, with English subtitles.</sub>
 </p>
 
