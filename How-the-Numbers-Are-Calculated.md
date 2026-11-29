@@ -138,6 +138,18 @@ Find mode averages readings by compass heading and fits one smooth lobe around t
 body's shading gives. The arrow points to the lobe's peak. The confidence depends on how much the signal varied,
 how well the lobe fits, and how many directions were measured.
 
+## Busy times
+
+For each cell, download tests in one part of the day are compared with those at other times. A cell is listed when:
+
+- typical speed is at least 40% lower, and most pairs of tests agree (85%, or 92% when there are few)
+- the signal then isn't more than 3 dB weaker, which would explain it by itself
+- there are at least 6 test sessions on at least 3 days on each side
+
+**Likely** means at least 8 sessions on 5 days each side, or that the radio readings agree. The radio check compares RSRQ
+with what's normal for that cell at the same signal strength, by day. On its own it's only **a hint**, because interference
+looks the same. On made-up random speeds, this reported a busy cell that wasn't there in about 2% of cases or fewer.
+
 ## Data sources
 
 - **Tower positions:** [OpenCelliD](https://opencellid.org), the world's largest open database of cell

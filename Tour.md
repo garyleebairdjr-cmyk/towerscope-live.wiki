@@ -203,6 +203,10 @@ Recording is off until you turn it on there. Once it's on, the longer you use th
   download speed where you've run tests. The area you're in is marked *Here*.
 - **Time of day:** typical signal and speed by morning, afternoon, evening and night, with a plain-language
   finding when there's a real difference (for example, *speeds here are about 60% lower in the evening*).
+- **Busy times:** cells that tend to be slower at a certain part of the day. Each cell is compared only with itself, and
+  only when the signal was about as strong. It needs speed tests on the same cell on several days: at least six in that
+  part of the day and six at other times (tests within half an hour count as one). Diagnosis also mentions it when you're
+  on that cell at that time.
 - **Your towers:** every cell you've used, with your typical signal and speed on each.
 - **Alerts:** a warning when this week is clearly worse than usual where you are (6 dB weaker signal, or
   downloads 40% slower), comparing readings from the same phone only.
