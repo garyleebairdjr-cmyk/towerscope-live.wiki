@@ -44,6 +44,8 @@ contacts. It's optional: if you deny it, everything else works with a few less d
 permission on iPhone.
 
 ### How do I get an OpenCelliD key?
+
+In the US, on Android, the app works without one; a key gets you the latest towers.
 It's free and takes about a minute:
 
 1. In TowerScope Live, open **Settings**, then **Tower database**, and tap **Get a free key**

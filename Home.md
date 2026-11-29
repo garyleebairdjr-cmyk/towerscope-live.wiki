@@ -42,6 +42,7 @@
 | 📏 **Measures the distance** | Up to four independent methods, shown side by side, in miles or kilometres. |
 | 📶 **Explains your signal** | Every measurement graded and explained in plain language, with live history charts. |
 | 🚀 **Tests your speed** | Measures download, upload and ping, and compares them with what your signal *should* deliver. |
+| 🛜 **Wireless mode** | Lists nearby Wi-Fi and Bluetooth, helps you walk to one, and keeps a private Wi-Fi vault. [Read more](Wireless-Mode). |
 | 🩺 **Diagnoses problems** | Spots common issues (weak signal, a better cell nearby, weak 5G, battery saver, a busy tower) and tells you what to do. |
 | 🧭 **Finds your best spot** | Walk around and compare signal at each place; your best spot rises to the top. |
 | 📖 **Gives honest advice** | A guide to what really improves reception, and which popular tricks don't work. |

@@ -44,13 +44,15 @@ It follows the Play edition's privacy rules and price. The details are in [IOS.m
 | App name on your phone | TowerScope Live | TowerScope Live (Open Source) | TowerScope Live |
 | Identifies the tower you're connected to | Yes | Yes | No, iOS doesn't allow it |
 | Live signal strength and charts | Yes | Yes | No, iOS doesn't allow it |
-| Nearby towers from OpenCelliD | Yes | Yes | Yes |
+| Nearby towers from OpenCelliD | US towers come with the app; a free key adds the latest, and is needed elsewhere | US towers come with the app; a free key adds the latest, and is needed elsewhere | Yes, with a free key |
 | Distance and direction | To your serving tower | To your serving tower | To the nearest known tower |
 | Speed test | Yes | Yes | Yes |
+| [Wireless mode](Wireless-Mode): Wi-Fi and Bluetooth lists, Find mode, Wi-Fi vault | Yes, only while the app is open | Yes, only while the app is open | Not available |
 | Location | Precise, only while the app is open | Precise, only while the app is open (unless you turn on background recording) | Precise, only while the app is open |
 | Background recording | Not available | Optional, off by default, with a notification while it runs | Not available |
 | Long-term history | Not available | Optional, off by default, up to 90 days on the phone | Not available |
 | Location kept with history | Not applicable | Your choice: exact, approximate (about 100 m) or none | Not applicable |
+| Tower positions from OpenCelliD | In memory until the app closes | Saved on the phone up to 30 days, can be turned off; never backed up | In memory until the app closes |
 | Google backup of history | Not applicable | Optional, off by default | Not applicable |
 | Export | Not available | Optional CSV export | Not available |
 | Billing | Google Play, one-time unlock | None | App Store, one-time unlock |

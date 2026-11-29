@@ -124,6 +124,20 @@ widths, because concentrating power in a narrower channel can be faster at long 
 | Wavelength | c / f | Physical size of the radio wave. |
 | eNB / gNB ID | cell ID ÷ 256 (LTE), ÷ 4096 (5G, typical) | Identifies the physical tower site; the rest is the sector. |
 
+## Wi-Fi and Bluetooth distance
+
+Wireless mode uses a log-distance path-loss model:
+
+`distance in metres = 10 ^ ((signal at 1 m − measured signal) / (10 × exponent))`
+
+The exponent describes the surroundings (2 is open air, 3 a typical home, 4 or more many walls). The signal at one
+metre is a setting you can calibrate. For 5 and 6 GHz Wi-Fi it's shifted by 20·log₁₀ of the frequency ratio, and for
+Bluetooth by the transmit power when the device advertises it. Results are held between 0.1 and 500 m.
+
+Find mode averages readings by compass heading and fits one smooth lobe around the circle, which is the shape your
+body's shading gives. The arrow points to the lobe's peak. The confidence depends on how much the signal varied,
+how well the lobe fits, and how many directions were measured.
+
 ## Data sources
 
 - **Tower positions:** [OpenCelliD](https://opencellid.org), the world's largest open database of cell
