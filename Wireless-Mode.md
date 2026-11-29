@@ -9,7 +9,14 @@ in whichever you used last. Distances follow **Settings, Units** (Imperial or Me
 It scans only while its screens are open. Nothing it finds is uploaded, saved or exported. See
 [Privacy and permissions](Privacy-and-Permissions).
 
-<!-- wireless screenshots -->
+<p align="center">
+  <img src="images/wireless/wifi.png" width="200" alt="Wi-Fi list">
+  <img src="images/wireless/find-pick.png" width="200" alt="Find: choosing what to look for">
+  <img src="images/wireless/find-start.png" width="200" alt="Find: compass and signal meter">
+  <img src="images/wireless/vault.png" width="200" alt="Wi-Fi vault, locked">
+</p>
+
+*Network names and addresses are blacked out.*
 
 ## Wi-Fi
 

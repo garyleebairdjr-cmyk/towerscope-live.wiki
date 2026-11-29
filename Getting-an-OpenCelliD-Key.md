@@ -1,5 +1,8 @@
 # Getting an OpenCelliD key
 
+> **In the US, on Android?** Tower positions come with the app, so it works without a key. A free key is still worth
+> adding, to get the latest towers and positions. Outside the US, and on iPhone, you need one.
+
 TowerScope Live looks up where towers are in [OpenCelliD](https://opencellid.org), the largest open
 database of cell towers. A key is free and takes about two minutes. There's no password to set up:
 OpenCelliD signs you in with a link it emails you.

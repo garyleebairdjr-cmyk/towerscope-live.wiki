@@ -45,7 +45,8 @@ yourself and which shows a notification for as long as it runs.
 | You've added an OpenCelliD key and the app lists nearby towers | OpenCelliD | A box of about 2 by 2 km around your GPS position, and your API key. |
 | You run a speed test | Cloudflare (`speed.cloudflare.com`) | Test data. Like any website, Cloudflare sees your IP address. |
 
-Without an OpenCelliD key, the app makes **no network requests at all** except speed tests you start.
+On Android, US towers come with the app and are looked up on your phone, with nothing sent. Without an OpenCelliD key,
+the app makes **no network requests at all** except speed tests you start.
 
 ## What it stores on your phone
 

@@ -143,7 +143,8 @@ Details: [How the numbers are calculated](How-the-Numbers-Are-Calculated).
 - **Heard by your phone:** neighbor cells, strongest first.
 - **Switch towers:** buttons that open airplane mode and network mode, the two settings that make your
   phone choose a tower again. No app can pick a tower for you. See the [FAQ](FAQ-and-Troubleshooting#can-i-choose-which-tower-my-phone-uses).
-- **Database nearby:** towers recorded in OpenCelliD within about 1 km (0.6 mi). Needs a key. On iPhone the
+- **Database nearby:** towers recorded in OpenCelliD within about 1 km (0.6 mi). In the US, on Android, they come
+  with the app, and a key adds the latest; elsewhere it needs a key. On iPhone the
   Towers tab opens here, because the phone can't report the cells it hears.
 
 ---
@@ -221,12 +222,13 @@ The settings at the bottom of the screen:
 - **Include in my Google backup:** off by default.
 - **Export as a spreadsheet (CSV):** opens Android's share sheet with `towerscope-history.csv`, so you can
   save it to Files or Drive, or send it where you choose. Each row is one reading or speed test, with the time
-  (UTC and local hour), location, cell, signal or speeds, and the phone model.
+  (UTC and local hour), location, cell, signal or speeds, and the phone model. You can open the file on the
+  [signal map](https://garyleebairdjr-cmyk.github.io/towerscope-live/map/), a web page that keeps it in your browser.
 - **Delete all history.**
 
 ## Settings
 
-- **Tower database:** your OpenCelliD key (stored only on the phone, excluded from backups).
+- **Tower database:** the towers that come with the app, and your OpenCelliD key (stored only on the phone, excluded from backups).
 - **Propagation model:** environment (urban, suburban, rural), tower height, transmit power and handset
   power. These tune the path-loss distance and speed estimates.
 - **Display:** units (miles/feet or km/m; defaults to your region) and refresh rate.
