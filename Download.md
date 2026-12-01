@@ -1,10 +1,10 @@
 # Download
 
-## Latest: TowerScope Live 0.9.20 pre-beta
+## Latest: TowerScope Live 0.9.22 pre-beta
 
-Released Nov 29, 2026 · 🧪 Pre-beta · 8.8 MB
+Released Dec 1, 2026 · 🧪 Pre-beta · 8.8 MB
 
-<a href="https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/download/v0.9.20/TowerScope-Live-0.9.20.apk"><img src="https://img.shields.io/badge/Download-v0.9.20-22D3EE?style=for-the-badge&logo=android&logoColor=white" alt="Download v0.9.20"></a>
+<a href="https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/download/v0.9.22/TowerScope-Live-0.9.22.apk"><img src="https://img.shields.io/badge/Download-v0.9.22-22D3EE?style=for-the-badge&logo=android&logoColor=white" alt="Download v0.9.22"></a>
 
 Open this page **on your phone** and tap the button. New here? Read [Installing on Android](Installing-on-Android) first; it takes about a minute.
 
@@ -21,6 +21,7 @@ Every build is signed with the same key, so you can install any of them over ano
 
 | Version | Released | Channel | Download | Changes |
 |---|---|---|---|---|
+| [v0.9.22](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/tag/v0.9.22) | Dec 1, 2026 | 🧪 Pre-beta | [TowerScope-Live-0.9.22.apk](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/download/v0.9.22/TowerScope-Live-0.9.22.apk) (8.8 MB) | Merge pull request #5 from garyleebairdjr-cmyk/ios/wildhorse-bundle-id |
 | [v0.9.20](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/tag/v0.9.20) | Nov 29, 2026 | 🧪 Pre-beta | [TowerScope-Live-0.9.20.apk](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/download/v0.9.20/TowerScope-Live-0.9.20.apk) (8.8 MB) | Merge pull request #4 from garyleebairdjr-cmyk/feature/busy-towers |
 | [v0.9.18](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/tag/v0.9.18) | Nov 29, 2026 | 🧪 Pre-beta | [TowerScope-Live-0.9.18.apk](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/download/v0.9.18/TowerScope-Live-0.9.18.apk) (8.8 MB) | Merge pull request #3 from garyleebairdjr-cmyk/feature/next |
 | [v0.9.16](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/tag/v0.9.16) | Nov 28, 2026 | 🧪 Pre-beta | [TowerScope-Live-0.9.16.apk](https://github.com/garyleebairdjr-cmyk/towerscope-live/releases/download/v0.9.16/TowerScope-Live-0.9.16.apk) (3.1 MB) | Merge pull request #2 from garyleebairdjr-cmyk/video-pages |
